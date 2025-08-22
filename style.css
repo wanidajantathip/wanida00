@@ -1,0 +1,26 @@
+a{
+    text-decoration: none;
+}
+.head{
+    width: 100%;
+    border-bottom: 2px solid #dfe9f5 ;
+    padding: 6px;
+    background-color: darkred;
+}
+.right{
+    float: right;
+}
+.f{
+    background-color: rgb(255, 136, 80);
+    padding: 10px;
+}
+.m{
+    background-color: rgb(253, 158, 49);
+    padding: 10px;
+}
+.h{
+    width: 100%;
+    border-bottom: 2px solid #dfe9f5 ;
+    padding: 6px;
+    background-color: darkred;
+}
